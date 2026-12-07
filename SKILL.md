@@ -1,6 +1,6 @@
 ---
 name: reddit-problem-evidence
-description: Validate a problem statement with Reddit evidence: 50+ linked comments per point, a references doc and an evidence-map visual.
+description: "Validate a problem statement with Reddit evidence: 50+ linked comments per point, a references doc and an evidence-map visual."
 ---
 
 # Reddit evidence for a problem statement
