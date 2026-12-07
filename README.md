@@ -51,9 +51,15 @@ Problem statement: *"Remote workers struggle to switch off after work because th
 3. Zip that folder again. `SKILL.md` must sit inside the `reddit-problem-evidence` folder.
 4. In Claude, go to **Customize → Skills**, click **+**, choose **Upload a skill**, and select the ZIP.
 
-**Claude Code**
+**Claude Code, Cursor, Codex and other coding agents**
 
-Copy the `reddit-problem-evidence` folder into `~/.claude/skills/`.
+With Node.js 22.20 or later, run:
+
+```bash
+npx skills add abinavs681-lgtm/reddit-problem-evidence
+```
+
+Add `-g` to install it for all projects. This uses the open [skills CLI](https://github.com/vercel-labs/skills). You can also copy the `reddit-problem-evidence` folder into `~/.claude/skills/` by hand.
 
 ## Use
 
